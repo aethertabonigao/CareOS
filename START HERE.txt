@@ -1,0 +1,6 @@
+1. Extract the entire ZIP, keeping the CareOS and Service folders together.
+2. Open CareOS\CareOS.exe.
+3. Enter your CareOS staff username and password. On first use, also enter
+   the Supabase database password in the field below them.
+4. Click Sign in. Windows remembers the database password for this account
+   after a successful connection.
